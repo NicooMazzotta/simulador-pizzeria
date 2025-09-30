@@ -3,50 +3,80 @@
   <head>
     <meta charset="UTF-8" />
     <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-    <title>Simulador de Pizzería</title>
+    <title>Pizzería Mama Mía</title>
     <link rel="stylesheet" href="styles.css" />
   </head>
+
   <body>
-    <div class="container">
+    <div class="contenedor">
       <header>
-        <h1>🍕 Simulador de Pizzería "Mama Mía"</h1>
+        <h1>🍕 Pizzería Mama Mía</h1>
+        <p>Las mejores pizzas artesanales de la ciudad</p>
       </header>
 
-      <main>
-        <section class="descripcion">
-          <h2>¿Cómo funciona el simulador?</h2>
-          <p>
-            Este simulador de pizzería te permite hacer pedidos de forma
-            interactiva usando JavaScript. Podrás elegir entre diferentes tipos
-            de pizzas, seleccionar cantidades y el sistema calculará
-            automáticamente el total de tu pedido, aplicando descuentos cuando
-            corresponda.
-          </p>
+      <div class="contenido-principal">
+        <!-- Sección de Pizzas -->
+        <div class="seccion-pizzas">
+          <h2>Nuestro Menú</h2>
 
-          <p>
-            La interacción se realiza completamente a través de la consola del
-            navegador y cuadros de diálogo. Para comenzar, abre las herramientas
-            de desarrollador (F12), ve a la pestaña "Console" y ejecuta la
-            función <code>iniciarSimulador()</code>.
-          </p>
-        </section>
+          <div class="info-descuentos">
+            <h3>🎉 ¡Descuentos especiales!</h3>
+            <ul>
+              <li>✨ 3-4 unidades: 5% de descuento</li>
+              <li>🌟 5 o más unidades: 10% de descuento</li>
+            </ul>
+          </div>
 
-        <section class="instrucciones">
-          <h3>Instrucciones:</h3>
-          <ol>
-            <li>Abre la consola del navegador (F12)</li>
-            <li>Escribe: <code>iniciarSimulador()</code></li>
-            <li>Sigue las instrucciones en pantalla</li>
-            <li>¡Disfruta tu pizza virtual!</li>
-          </ol>
-        </section>
-      </main>
+          <div class="grilla-pizzas" id="grillaPizzas">
+            <!-- Las pizzas se generarán dinámicamente con JS -->
+          </div>
+        </div>
 
-      <footer>
-        <p>CoderHouse - JavaScript Flex</p>
-      </footer>
+        <!-- Sección del Carrito -->
+        <div class="seccion-carrito">
+          <h2>🛒 Tu Pedido</h2>
+
+          <div id="contenidoCarrito">
+            <div class="carrito-vacio">
+              <div class="icono-carrito-vacio">🍕</div>
+              <p>Tu carrito está vacío</p>
+              <p style="font-size: 0.9em; margin-top: 10px">
+                ¡Agrega algunas pizzas deliciosas!
+              </p>
+            </div>
+          </div>
+
+          <div
+            class="acciones-carrito"
+            id="accionesCarrito"
+            style="display: none"
+          >
+            <button class="boton-vaciar" id="botonVaciarCarrito">
+              Vaciar Carrito
+            </button>
+            <button class="boton-finalizar" id="botonFinalizarCompra">
+              Finalizar Compra
+            </button>
+          </div>
+        </div>
+      </div>
     </div>
 
-    <script src="script.js"></script>
+    <!-- Modal de confirmación -->
+    <div class="modal" id="modalConfirmacion">
+      <div class="contenido-modal">
+        <div class="icono-modal">✅</div>
+        <h2>¡Pedido Confirmado!</h2>
+        <p id="mensajeModal">Tu pedido ha sido registrado con éxito</p>
+        <button class="boton-cerrar-modal" id="botonCerrarModal">Cerrar</button>
+      </div>
+    </div>
+
+    <script src="js/clases/pizza.js"></script>
+    <script src="js/clases/pedido.js"></script>
+    <script src="js/modulos/menu.js"></script>
+    <script src="js/modulos/localstorage.js"></script>
+    <script src="js/modulos/dom.js"></script>
+    <script src="js/main.js"></script>
   </body>
 </html>

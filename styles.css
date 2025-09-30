@@ -1,5 +1,3 @@
-/* styles.css */
-
 * {
   margin: 0;
   padding: 0;
@@ -7,107 +5,390 @@
 }
 
 body {
-  font-family: Arial, sans-serif;
-  line-height: 1.6;
-  color: #333;
-  background-color: #f4f4f4;
+  font-family: "Segoe UI", Tahoma, Geneva, Verdana, sans-serif;
+  background: linear-gradient(135deg, #667eea 0%, #764ba2 100%);
+  min-height: 100vh;
+  padding: 20px;
 }
 
-.container {
-  max-width: 800px;
+.contenedor {
+  max-width: 1400px;
   margin: 0 auto;
-  padding: 20px;
-  background-color: white;
-  min-height: 100vh;
-  box-shadow: 0 0 10px rgba(0, 0, 0, 0.1);
 }
 
 header {
+  background: white;
+  padding: 30px;
+  border-radius: 15px;
   text-align: center;
   margin-bottom: 30px;
-  padding: 20px 0;
-  background-color: #e74c3c;
-  color: white;
-  border-radius: 8px;
+  box-shadow: 0 10px 30px rgba(0, 0, 0, 0.2);
 }
 
 header h1 {
+  color: #e74c3c;
   font-size: 2.5em;
   margin-bottom: 10px;
 }
 
-main {
-  margin-bottom: 40px;
+header p {
+  color: #666;
+  font-size: 1.1em;
 }
 
-.descripcion {
-  background-color: #f8f9fa;
-  padding: 25px;
-  border-radius: 8px;
-  margin-bottom: 25px;
-  border-left: 4px solid #e74c3c;
+.contenido-principal {
+  display: grid;
+  grid-template-columns: 1fr 400px;
+  gap: 30px;
 }
 
-.descripcion h2 {
+/* SECCIÓN DE PIZZAS */
+.seccion-pizzas {
+  background: white;
+  padding: 30px;
+  border-radius: 15px;
+  box-shadow: 0 10px 30px rgba(0, 0, 0, 0.2);
+}
+
+.seccion-pizzas h2 {
   color: #e74c3c;
-  margin-bottom: 15px;
-  font-size: 1.5em;
+  margin-bottom: 25px;
+  font-size: 1.8em;
+  border-bottom: 3px solid #e74c3c;
+  padding-bottom: 10px;
 }
 
-.descripcion p {
-  margin-bottom: 15px;
-  text-align: justify;
+.grilla-pizzas {
+  display: grid;
+  grid-template-columns: repeat(auto-fill, minmax(250px, 1fr));
+  gap: 20px;
 }
 
-.instrucciones {
-  background-color: #e8f5e8;
+.tarjeta-pizza {
+  background: #f8f9fa;
+  border-radius: 12px;
   padding: 20px;
-  border-radius: 8px;
-  border-left: 4px solid #27ae60;
+  text-align: center;
+  transition: transform 0.3s, box-shadow 0.3s;
+  border: 2px solid transparent;
 }
 
-.instrucciones h3 {
+.tarjeta-pizza:hover {
+  transform: translateY(-5px);
+  box-shadow: 0 8px 20px rgba(231, 76, 60, 0.3);
+  border-color: #e74c3c;
+}
+
+.icono-pizza {
+  font-size: 4em;
+  margin-bottom: 15px;
+}
+
+.tarjeta-pizza h3 {
+  color: #333;
+  margin-bottom: 10px;
+  font-size: 1.3em;
+}
+
+.ingredientes-pizza {
+  color: #666;
+  font-size: 0.9em;
+  margin-bottom: 15px;
+  min-height: 60px;
+}
+
+.precio-pizza {
+  color: #e74c3c;
+  font-size: 1.5em;
+  font-weight: bold;
+  margin-bottom: 15px;
+}
+
+.selector-cantidad {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  gap: 10px;
+  margin-bottom: 15px;
+}
+
+.selector-cantidad button {
+  background: #e74c3c;
+  color: white;
+  border: none;
+  width: 35px;
+  height: 35px;
+  border-radius: 50%;
+  cursor: pointer;
+  font-size: 1.2em;
+  transition: background 0.3s;
+}
+
+.selector-cantidad button:hover {
+  background: #c0392b;
+}
+
+.selector-cantidad span {
+  font-size: 1.3em;
+  font-weight: bold;
+  min-width: 30px;
+}
+
+.boton-agregar {
+  background: #27ae60;
+  color: white;
+  border: none;
+  padding: 12px 30px;
+  border-radius: 25px;
+  cursor: pointer;
+  font-size: 1em;
+  font-weight: bold;
+  transition: background 0.3s, transform 0.2s;
+  width: 100%;
+}
+
+.boton-agregar:hover {
+  background: #229954;
+  transform: scale(1.05);
+}
+
+/* SECCIÓN DEL CARRITO */
+.seccion-carrito {
+  background: white;
+  padding: 30px;
+  border-radius: 15px;
+  box-shadow: 0 10px 30px rgba(0, 0, 0, 0.2);
+  height: fit-content;
+  position: sticky;
+  top: 20px;
+}
+
+.seccion-carrito h2 {
+  color: #e74c3c;
+  margin-bottom: 20px;
+  font-size: 1.8em;
+  border-bottom: 3px solid #e74c3c;
+  padding-bottom: 10px;
+}
+
+.carrito-vacio {
+  text-align: center;
+  padding: 40px 20px;
+  color: #999;
+}
+
+.icono-carrito-vacio {
+  font-size: 4em;
+  margin-bottom: 15px;
+}
+
+.items-carrito {
+  margin-bottom: 20px;
+}
+
+.item-carrito {
+  background: #f8f9fa;
+  padding: 15px;
+  border-radius: 8px;
+  margin-bottom: 10px;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+}
+
+.info-item-carrito h4 {
+  color: #333;
+  margin-bottom: 5px;
+}
+
+.info-item-carrito p {
+  color: #666;
+  font-size: 0.9em;
+}
+
+.precio-item-carrito {
+  text-align: right;
+}
+
+.precio-item-carrito .precio {
+  color: #e74c3c;
+  font-weight: bold;
+  font-size: 1.1em;
+}
+
+.precio-item-carrito .descuento {
+  color: #27ae60;
+  font-size: 0.85em;
+  margin-top: 3px;
+}
+
+.boton-eliminar {
+  background: #e74c3c;
+  color: white;
+  border: none;
+  padding: 5px 10px;
+  border-radius: 5px;
+  cursor: pointer;
+  font-size: 0.85em;
+  margin-top: 8px;
+}
+
+.boton-eliminar:hover {
+  background: #c0392b;
+}
+
+.resumen-carrito {
+  border-top: 2px solid #eee;
+  padding-top: 20px;
+  margin-top: 20px;
+}
+
+.linea-resumen-carrito {
+  display: flex;
+  justify-content: space-between;
+  margin-bottom: 10px;
+  font-size: 1.1em;
+}
+
+.total-resumen-carrito {
+  display: flex;
+  justify-content: space-between;
+  margin-top: 15px;
+  padding-top: 15px;
+  border-top: 2px solid #e74c3c;
+  font-size: 1.4em;
+  font-weight: bold;
+  color: #e74c3c;
+}
+
+.acciones-carrito {
+  display: flex;
+  flex-direction: column;
+  gap: 10px;
+  margin-top: 20px;
+}
+
+.boton-vaciar {
+  background: #95a5a6;
+  color: white;
+  border: none;
+  padding: 12px;
+  border-radius: 8px;
+  cursor: pointer;
+  font-size: 1em;
+  transition: background 0.3s;
+}
+
+.boton-vaciar:hover {
+  background: #7f8c8d;
+}
+
+.boton-finalizar {
+  background: #27ae60;
+  color: white;
+  border: none;
+  padding: 15px;
+  border-radius: 8px;
+  cursor: pointer;
+  font-size: 1.1em;
+  font-weight: bold;
+  transition: background 0.3s, transform 0.2s;
+}
+
+.boton-finalizar:hover {
+  background: #229954;
+  transform: scale(1.02);
+}
+
+.info-descuentos {
+  background: #fff3cd;
+  padding: 15px;
+  border-radius: 8px;
+  margin-bottom: 20px;
+  border-left: 4px solid #ffc107;
+}
+
+.info-descuentos h3 {
+  color: #856404;
+  margin-bottom: 10px;
+  font-size: 1em;
+}
+
+.info-descuentos ul {
+  list-style: none;
+  color: #856404;
+  font-size: 0.9em;
+}
+
+.info-descuentos li {
+  margin-bottom: 5px;
+}
+
+/* Modal */
+.modal {
+  display: none;
+  position: fixed;
+  top: 0;
+  left: 0;
+  width: 100%;
+  height: 100%;
+  background: rgba(0, 0, 0, 0.7);
+  justify-content: center;
+  align-items: center;
+  z-index: 1000;
+}
+
+.modal.activo {
+  display: flex;
+}
+
+.contenido-modal {
+  background: white;
+  padding: 40px;
+  border-radius: 15px;
+  text-align: center;
+  max-width: 500px;
+  animation: deslizarModal 0.3s;
+}
+
+@keyframes deslizarModal {
+  from {
+    transform: translateY(-50px);
+    opacity: 0;
+  }
+  to {
+    transform: translateY(0);
+    opacity: 1;
+  }
+}
+
+.icono-modal {
+  font-size: 5em;
+  margin-bottom: 20px;
+}
+
+.contenido-modal h2 {
   color: #27ae60;
   margin-bottom: 15px;
 }
 
-.instrucciones ol {
-  margin-left: 20px;
-}
-
-.instrucciones li {
-  margin-bottom: 8px;
-}
-
-code {
-  background-color: #f1f1f1;
-  padding: 2px 6px;
-  border-radius: 3px;
-  font-family: "Courier New", monospace;
-  color: #e74c3c;
-  font-weight: bold;
-}
-
-footer {
-  text-align: center;
-  padding: 20px 0;
-  border-top: 1px solid #ddd;
+.contenido-modal p {
   color: #666;
-  font-style: italic;
+  margin-bottom: 25px;
+  font-size: 1.1em;
 }
 
-/* Responsive */
-@media (max-width: 600px) {
-  .container {
-    padding: 15px;
-  }
+.boton-cerrar-modal {
+  background: #e74c3c;
+  color: white;
+  border: none;
+  padding: 12px 40px;
+  border-radius: 25px;
+  cursor: pointer;
+  font-size: 1.1em;
+  transition: background 0.3s;
+}
 
-  header h1 {
-    font-size: 2em;
-  }
-
-  .descripcion,
-  .instrucciones {
-    padding: 15px;
-  }
+.boton-cerrar-modal:hover {
+  background: #c0392b;
 }
