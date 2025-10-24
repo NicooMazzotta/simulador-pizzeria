@@ -34,7 +34,7 @@ Simulador de una pizzería que permite a los usuarios explorar un menú de pizza
 - Animaciones y transiciones suaves
 - Mensajes de error sutiles
 
-### Características de JavaScript Implementadas
+## Características de JavaScript Implementadas
 
 - Clases: `Pizza` y `Pedido` para modelado de datos
 - Async/Await: Carga asíncrona de datos desde JSON
@@ -44,7 +44,7 @@ Simulador de una pizzería que permite a los usuarios explorar un menú de pizza
 - DOM: Generación dinámica de elementos
 - Event Listeners: Interactividad completa
 
-### Librerías Externas
+## Librerías Externas
 
 - **[SweetAlert2](https://sweetalert2.github.io/)**: Modales y alertas elegantes
 - **[Toastify JS](https://apvarun.github.io/toastify-js/)**: Notificaciones tipo toast
@@ -58,7 +58,7 @@ Simulador de una pizzería que permite a los usuarios explorar un menú de pizza
 5. Finalizar Compra: Haz clic en "Finalizar Compra" para confirmar el pedido
 6. Vaciar Carrito: Si deseas empezar de nuevo, usa el botón "Vaciar Carrito"
 
-## 👨‍💻 Autor
+## Autor
 
 Nicolás Mazzotta  
 Curso: JavaScript Flex - CoderHouse  
