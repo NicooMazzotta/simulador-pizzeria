@@ -5,8 +5,21 @@
     <meta name="viewport" content="width=device-width, initial-scale=1.0" />
     <title>Pizzería Mama Mía</title>
     <link rel="stylesheet" href="styles.css" />
-  </head>
 
+    <!-- SweetAlert2 - Librería para modales elegantes -->
+    <script src="https://cdn.jsdelivr.net/npm/sweetalert2@11"></script>
+
+    <!-- Toastify - Librería para notificaciones -->
+    <link
+      rel="stylesheet"
+      type="text/css"
+      href="https://cdn.jsdelivr.net/npm/toastify-js/src/toastify.min.css"
+    />
+    <script
+      type="text/javascript"
+      src="https://cdn.jsdelivr.net/npm/toastify-js"
+    ></script>
+  </head>
   <body>
     <div class="contenedor">
       <header>
@@ -62,16 +75,7 @@
       </div>
     </div>
 
-    <!-- Modal de confirmación -->
-    <div class="modal" id="modalConfirmacion">
-      <div class="contenido-modal">
-        <div class="icono-modal">✅</div>
-        <h2>¡Pedido Confirmado!</h2>
-        <p id="mensajeModal">Tu pedido ha sido registrado con éxito</p>
-        <button class="boton-cerrar-modal" id="botonCerrarModal">Cerrar</button>
-      </div>
-    </div>
-
+    <!-- Archivos JavaScript en orden de dependencias -->
     <script src="js/clases/pizza.js"></script>
     <script src="js/clases/pedido.js"></script>
     <script src="js/modulos/menu.js"></script>

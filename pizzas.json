@@ -1,0 +1,37 @@
+[
+  {
+    "id": 1,
+    "nombre": "Muzzarella",
+    "precio": 8000,
+    "ingredientes": ["muzzarella", "tomate"],
+    "imagen": "🍕"
+  },
+  {
+    "id": 2,
+    "nombre": "Napolitana",
+    "precio": 8500,
+    "ingredientes": ["muzzarella", "tomate", "rodaja de tomate"],
+    "imagen": "🍕"
+  },
+  {
+    "id": 3,
+    "nombre": "Margarita",
+    "precio": 9000,
+    "ingredientes": ["muzzarella", "tomate", "albahaca"],
+    "imagen": "🍕"
+  },
+  {
+    "id": 4,
+    "nombre": "Fugazzeta",
+    "precio": 12000,
+    "ingredientes": ["muzzarella", "cebolla", "jamón"],
+    "imagen": "🍕"
+  },
+  {
+    "id": 5,
+    "nombre": "Cuatro Quesos",
+    "precio": 12000,
+    "ingredientes": ["muzzarella", "fontina", "roquefort", "cheddar"],
+    "imagen": "🍕"
+  }
+]
